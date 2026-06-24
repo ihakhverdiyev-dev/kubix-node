@@ -1,0 +1,4 @@
+service: kubix-node
+owner: payments-team
+dependencies:
+  - kubix-go
